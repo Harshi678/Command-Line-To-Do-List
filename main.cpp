@@ -53,7 +53,7 @@ void clear(){
 int main(){
     // Load the vector after every program execution
     load();
-    cout<<"Commands: add <text>, list, done <n>, remove <n>, quit"<<'\n';
+    cout<<"Commands: add <text>, list, done <n>, clear, quit"<<'\n';
 
     string line;
     while(cout<<"> " && getline(cin,line)){
